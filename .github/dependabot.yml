@@ -13,7 +13,13 @@ updates:
       timezone: "America/Los_Angeles"
     commit-message:
       prefix: "[action] "
-
+    cooldown:
+      default-days: 0
+    groups:
+      dependencies:
+        applies-to: version-updates
+        patterns:
+          - "*"
   - package-ecosystem: "pip"
     directory: "/"
     schedule:
@@ -23,7 +29,13 @@ updates:
     commit-message:
       prefix: "[pip] "
       prefix-development: "[pip dev] "
-
+    cooldown:
+      default-days: 0
+    groups:
+      dependencies:
+        applies-to: version-updates
+        patterns:
+          - "*"
   - package-ecosystem: "docker"
     directories:
       - "/**/*"
@@ -33,7 +45,13 @@ updates:
       timezone: "America/Los_Angeles"
     commit-message:
       prefix: "[docker] "
-
+    cooldown:
+      default-days: 0
+    groups:
+      dependencies:
+        applies-to: version-updates
+        patterns:
+          - "*"
   - package-ecosystem: "gomod"
     directories:
       - "/**/*"
@@ -43,5 +61,12 @@ updates:
       timezone: "America/Los_Angeles"
     commit-message:
       prefix: "[gomod] "
+    cooldown:
+      default-days: 0
+    groups:
+      dependencies:
+        applies-to: version-updates
+        patterns:
+          - "*"
 
   # - package-ecosystem: "gitsubmodule"
