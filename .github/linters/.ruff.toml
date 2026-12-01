@@ -12,15 +12,14 @@ target-version = "py312"
 
 [lint]
 ignore = [
-    "BLE001",
-    "DTZ004",
-    "EXE001",
-    "I001",
-    "LOG015",
-    "RUF012",
-    "RUF100",
-    "SIM102"
+    "BLE001", # https://docs.astral.sh/ruff/rules/blind-except/
+    "DTZ004", # https://docs.astral.sh/ruff/rules/call-datetime-utcfromtimestamp/
+    "EXE001", # https://docs.astral.sh/ruff/rules/shebang-not-executable/
+    "I001",   # https://docs.astral.sh/ruff/rules/unsorted-imports/
+    "LOG015", # https://docs.astral.sh/ruff/rules/root-logger-call/
+    "RUF012", # https://docs.astral.sh/ruff/rules/mutable-class-default/
+    "RUF100", # https://docs.astral.sh/ruff/rules/unused-noqa/
+    "SIM102"  # https://docs.astral.sh/ruff/rules/collapsible-if/
 ]
 
 # extend-unfixable = ["RUF100"]
-
